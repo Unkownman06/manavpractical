@@ -1,0 +1,4 @@
+npm install -g @angular/cli
+npm install -g @angular/cli
+npx @angular/cli new student-record
+npx ng serve
