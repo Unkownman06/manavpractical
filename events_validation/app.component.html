@@ -1,0 +1,44 @@
+<h1>Angular Events and Validation</h1>
+
+<form #myForm="ngForm">
+
+  <label>Name:</label>
+  <br><br>
+
+  <input
+    type="text"
+    name="username"
+    ngModel
+    required
+    minlength="3"
+    #username="ngModel">
+
+  <br><br>
+
+  <div *ngIf="username.invalid && username.touched">
+
+    <small *ngIf="username.errors?.['required']">
+      Name is required
+    </small>
+
+    <br>
+
+    <small *ngIf="username.errors?.['minlength']">
+      Minimum 3 characters required
+    </small>
+
+  </div>
+
+  <br>
+
+  <button
+    [disabled]="!myForm.valid"
+    (click)="submitForm(username.value)">
+
+    Submit
+
+  </button>
+
+</form>
+
+<h2>{{message}}</h2>

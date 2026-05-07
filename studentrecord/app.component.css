@@ -1,0 +1,13 @@
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: lightblue;
+}

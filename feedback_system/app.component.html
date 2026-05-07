@@ -1,0 +1,26 @@
+<h1>Feedback System</h1>
+
+<div class="box">
+
+  <label>Name:</label>
+  <br><br>
+
+  <input type="text" #name>
+  <br><br>
+
+  <label>Feedback:</label>
+  <br><br>
+
+  <textarea #feedback></textarea>
+  <br><br>
+
+  <button
+    (click)="submitFeedback(name.value, feedback.value)">
+
+    Submit
+
+  </button>
+
+  <h2>{{message}}</h2>
+
+</div>

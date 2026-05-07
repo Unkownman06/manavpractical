@@ -1,0 +1,21 @@
+<h1>Student Record System</h1>
+
+<table border="1" cellpadding="10">
+
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Course</th>
+    <th>Marks</th>
+  </tr>
+
+  <tr *ngFor="let s of students">
+
+    <td>{{s.id}}</td>
+    <td>{{s.name}}</td>
+    <td>{{s.course}}</td>
+    <td>{{s.marks}}</td>
+
+  </tr>
+
+</table>
